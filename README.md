@@ -1,57 +1,35 @@
-<h1>Hi, I'm Max</h1>
+# Hi, I'm Max
 
-<p>I’m a frontend software engineer, dad, and amateur gardener. I enjoy coding, spending time with my family, and cultivating my garden.</p>
+I'm a software architect and front-end engineer in East Montpelier, Vermont. I build the checkout that other companies put in their stores.
 
-<h2>About Me</h2>
+[Website](https://www.maxwellbenton.com) | [LinkedIn](https://www.linkedin.com/in/maxwellbenton/) | [Email](mailto:maxwellbenton@gmail.com)
 
-<h3>Current Role</h3>
+## Work
 
-I'm a technical lead and senior front-end software engineer at Mastercard. My work focuses on designing and leading the engineering of web applications and SDKs for Mastercard’s Click to Pay / Unified Checkout Solutions products.
+Since 2021 I've built and led Mastercard checkout SDKs and a web component library used by companies including Amazon, Meta and TikTok. The Unified Checkout SDK processes more than $10 billion a year across 50+ markets.
 
-<h3>Things I've Worked On</h3>
+These days I'm designing how AI agents connect securely to payment services, including a prototype MCP server and gateway.
 
-For the past four and a half years, I have mainly worked on [Mastercard's Unified Checkout Solution](https://developer.mastercard.com/unified-checkout-solutions/documentation/) for online retailers and payment service providers. As part of this work, I've helped launch and maintain core components of UCS, including:
+You can see some of that work in public:
 
-- [Click to Pay](https://developer.mastercard.com/unified-checkout-solutions/documentation/use-cases/click-to-pay/), a JavaScript SDK that provides a 'card on file' checkout experience. This product is used by businesses in 48 countries and powers secure, streamlined checkout experience for millions of transactions a year.
-- [Installments at Checkout](https://developer.mastercard.com/unified-checkout-solutions/documentation/use-cases/mastercard-installments-at-checkout/), an embeddable web application for connecting online shoppers to lenders.
-- [Mastercard's Web Components suite](https://src.mastercard.com/srci/integration/components/index.html?path=/story/components-src-otp-input--src-otp-input) for helping businesses build a checkout experience on their own checkout pages.
-- [Mastercard's Checkout Solution](https://developer.mastercard.com/mastercard-checkout-solutions/documentation/) for payment service providers interested in using [Secure Remote Commerce](https://www.emvco.com/emv-technologies/secure-remote-commerce/), a set of API and SDK specifications for common integration patterns for Mastercard, Visa, Amex, and Discover card services.
+- [Click to Pay](https://developer.mastercard.com/unified-checkout-solutions/documentation/use-cases/click-to-pay/), a JavaScript SDK for paying with a card on file
+- [Mastercard's web components](https://src.mastercard.com/srci/integration/components/index.html?path=/story/components-src-otp-input--src-otp-input), for building checkout into any page
+- [Installments at Checkout](https://developer.mastercard.com/unified-checkout-solutions/documentation/use-cases/mastercard-installments-at-checkout/), an embedded app that connects shoppers with lenders
 
-Before Mastercard, I helped build and maintain [Flatiron School's Open-Source Software Engineering Curriculum](https://github.com/learn-co-curriculum), used in the school's [software engineering immersive and online bootcamps](https://flatironschool.com/welcome-to-flatiron-school/), [Amazon's Career Choice Program](https://flatironschool.com/blog/amazon-career-choice-program-2021-results/), and [re:coded](https://www.re-coded.com/).
+Before that, I led the team behind Flatiron School's [open-source software engineering curriculum](https://github.com/learn-co-curriculum), after starting there as a bootcamp student and then teaching.
 
-<h3>Skills and Technologies</h3>
+## Things I've made
 
-- Languages: JavaScript, TypeScript, Ruby, HTML, CSS
-- Frameworks/Libraries: React, Vue.js, Rails
-- Tools: Git, Webpack, Playwright, Jenkins
-- Methodologies: Agile, Scrum, CI/CD
+- **[Fridge Log](https://github.com/maxwellbenton/fridge-log)** logs groceries as you pass them in front of your phone's camera, then shows what to use first. Image recognition runs on the phone. [Try it](https://maxwellbenton.github.io/fridge-log/)
+- **[Basil](https://github.com/Open-Grove-Labs/basil)** is a personal finance tracker that keeps your data in your browser. [Try it](https://open-grove-labs.github.io/basil/)
+- **[Cutout Camera](https://github.com/maxwellbenton/cutout-camera)** turns a photo into a separate transparent image of every object in it, entirely on your device.
 
-<h3>Background</h3>
+## Tools I use
 
-Originally, I studied English literature in college. After a decade in retail management, I decided to switch careers. I enrolled in Flatiron School's software engineering bootcamp and upon graduating, joined the school as an instructor and then curriculum writer. Over time, I advanced to senior curriculum designer, software engineer, and eventually, curriculum manager before I joined Mastercard.
-<h3>Personal Interests</h3>
+TypeScript, JavaScript, Vue, React, Next.js, Node.js, web components, Storybook, Playwright, Vitest
 
-When I'm not coding, I'm trying to build a perennial garden. So far, I’ve planted: 
+## Away from the keyboard
 
-- apple trees
-- pear trees
-- plum trees
-- sunchokes
-- blueberries
-- black raspberries
-- yellow raspberries
-- strawberries
-- gooseberries
-- currants
-- forsythia
-- comfrey
-- lungwort
+I studied English literature and spent a decade in retail management before I learned to code. Now I'm a dad with a growing perennial garden: apples, pears, plums, blueberries, currants and a lot of sunchokes.
 
-*** 
-
-Feel free to reach out to connect or discuss potential opportunities!
-
-***
-
-<img src="https://github.com/maxwellbenton/hosted-files/blob/f401e8324131190c9dda71a60a894f25ba20e416/vermont.png" alt="a picture of where I live" width="100%">
-
+<img src="https://github.com/maxwellbenton/hosted-files/blob/f401e8324131190c9dda71a60a894f25ba20e416/vermont.png" alt="A view of where I live in Vermont" width="100%">
